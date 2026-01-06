@@ -102,7 +102,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
     final heights = [80.0, 110.0, 150.0, 110.0, 170.0, 110.0, 130.0];
 
     return SizedBox(
-      height: 200,
+      height: 250,
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         crossAxisAlignment: CrossAxisAlignment.end,
@@ -118,7 +118,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
                 builder: (context, value, child) {
                   return Container(
                     width: 35,
-                    height: value,
+                    height: value < 0 ? 0 : value,
                     decoration: BoxDecoration(
                       color: isHigh ? const Color(0xFFA9C128) : const Color(0xFFE0E0E0),
                       borderRadius: BorderRadius.circular(5),
